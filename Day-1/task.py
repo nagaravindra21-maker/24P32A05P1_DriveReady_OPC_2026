@@ -38,7 +38,7 @@ def ask(question):
 
 # Test college assistant
 print("College Assistant:")
-print(ask("Tell me the principal's name and hostel fee."))
+print(ask("what are the coureses available ."))
 
 
 # Initialize Groq client
